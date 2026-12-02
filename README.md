@@ -6,10 +6,6 @@ Built with Python and PySide6.
 
 ![PYTHON](https://img.shields.io/badge/PYTHON-3.10%2B-3776ab?style=for-the-badge&logo=python&logoColor=white&labelColor=555555)
 ![UI](https://img.shields.io/badge/UI-PYSIDE6-41cd52?style=for-the-badge&labelColor=555555)
-![BACKEND](https://img.shields.io/badge/BACKEND-YOUTUBE%20MUSIC-ff0000?style=for-the-badge&labelColor=555555)
-![LICENSE](https://img.shields.io/badge/LICENSE-ALL%20RIGHTS%20RESERVED-red?style=for-the-badge&labelColor=555555)
-
----
 
 ## Disclaimer
 
