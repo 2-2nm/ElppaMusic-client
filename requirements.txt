@@ -1,0 +1,4 @@
+PySide6>=6.6
+ytmusicapi>=1.7
+yt-dlp>=2024.10
+mutagen>=1.47
