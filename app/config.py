@@ -2,10 +2,10 @@
 import os
 from pathlib import Path
 
-APP_NAME = "Apple YTM"
-APP_USER_MODEL_ID = "AppleYTM.Player"
-SETTINGS_ORG = "AppleYTM"
-SETTINGS_APP = "AppleYTM"
+APP_NAME = "Elppa Music"
+APP_USER_MODEL_ID = "ElppaMusic.Player"
+SETTINGS_ORG = "ElppaMusic"
+SETTINGS_APP = "ElppaMusic"
 
 
 def data_dir() -> Path:

@@ -48,7 +48,7 @@ class _StationCard(QAbstractButton):
         draw_icon(p, "radio", QRectF(r.x() + 16, r.y() + 16, 24, 24), "#ffffff")
         p.setFont(theme.font(10, QFont.Weight.Bold, 1.0))
         p.setPen(QColor(255, 255, 255, 200))
-        p.drawText(QRectF(r.x() + 46, r.y() + 18, r.width() - 60, 20), Qt.AlignLeft | Qt.AlignVCenter, "APPLE YTM RADIO")
+        p.drawText(QRectF(r.x() + 46, r.y() + 18, r.width() - 60, 20), Qt.AlignLeft | Qt.AlignVCenter, "Elppa Music RADIO")
 
         # Title + description at bottom
         w = int(r.width() - 32)
